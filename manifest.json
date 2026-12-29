@@ -1,10 +1,10 @@
 {
   "schema": "https://make.fun/schemas/manifest.json",
   "slug": "u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "program": "program.py",
   "entry": "/output/entry.txt",
   "runs": [{"command": "python3 program.py"}],
-  "transcripts": ["sessions/"],
+  "transcripts": ["sessions/build.jsonl", "sessions/iterate.jsonl"],
   "source": "https://github.com/JEPEHHH/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64"
 }
